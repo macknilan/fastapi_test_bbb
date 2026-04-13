@@ -3,4 +3,4 @@ sqlalchemy==2.0.30
 psycopg2-binary==2.9.9
 ruff==0.4.9
 black==24.4.2
-pytest==8.2.2
+pytest==9.0.3
